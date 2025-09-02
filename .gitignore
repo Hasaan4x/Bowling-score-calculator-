@@ -1,0 +1,12 @@
+# Ignore build files
+*.o
+a.out
+*.out
+*.exe
+
+# Ignore valgrind logs
+valgrind.log
+
+# Ignore test binaries
+task1
+task2
