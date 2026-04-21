@@ -1,4 +1,4 @@
-# 🎳 Bowling Score Parser — C Coursework
+# 🎳 Bowling Score Parser 
 
 A C program that parses ten-pin bowling score strings and computes **frame-by-frame totals**, including correct handling of:
 - Strikes
